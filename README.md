@@ -299,3 +299,9 @@ Use [CITATION.cff](CITATION.cff) for the software and separately cite the lens-m
 ## License
 
 MIT. Telescope data and third-party lens models retain their own terms, attribution, and publication requirements.
+
+## Literature comparator: within-model versus between-model uncertainty (2026-12-17)
+
+Meneghetti et al. (2017), *The Frontier Fields lens modelling comparison project*, MNRAS 472, 3177–3216, [DOI](https://doi.org/10.1093/mnras/stx2064), establishes reconstruction-method comparisons against simulated known truth. The [MAST HFF lens models archive](https://archive.stsci.edu/prepds/frontier/lensmodels/) also records corrected map versions and uncertainty realizations. A map-family ensemble estimates uncertainty conditional on that family, not total disagreement between model assumptions. Before a real mass–light offset comparison, match kappa reference source-redshift conventions, WCS, smoothing and coverage; report centroid changes across model families separately from within-family draws. Shared lensing constraints and light-traces-mass priors prevent interpreting model agreement as independent dark matter confirmation.
+
+Source records screened 2026-12-17; AI-assisted annotation; no new numerical result.
